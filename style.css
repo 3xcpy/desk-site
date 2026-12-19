@@ -4,6 +4,12 @@
 	box-sizing: border-box;
 }
 
+:root {
+	--c1: #514f55;
+	--c2: #b9aece;
+	--c3: #1c1824;
+}
+
 html {
 	height: 100%;
 	width: 100%;
@@ -13,7 +19,7 @@ body {
 	text-align: center;
 	background-color: rgb(206, 128, 72);
 	font-family: "Manrope", sans-serif;
-	padding: 6px 20px 6px 170px;
+	padding: 6px 20px 6px 20px;
 	display: flex;
 	flex-direction: column;
 	justify-content: space-between;
@@ -167,7 +173,7 @@ footer p {
 	padding-top: 30px;
 }
 
-#top-drawer:hover {
+#top-drawer:hover, #top-drawer:focus-within {
 	transform: translateY(-135px);
 }
 
@@ -180,6 +186,6 @@ footer p {
 	padding-right: 32px;
 }
 
-#left-drawer:hover {
+#left-drawer:hover, #left-drawer:focus-within {
 	transform: translateX(-165px);
 }
